@@ -17,5 +17,5 @@
                                                
 ================================================================================
    [★] Developed & Maintained by: Dira Club
-   [★] Thanks for checking out our project!
+   [★] Thanks for checking out our projects!
 ================================================================================
